@@ -1,0 +1,39 @@
+/* Write your code here. */
+.faqItem-list-container {
+  border: 1px solid #d7dae6;
+  border-radius: 10px;
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+}
+.button-img {
+  border: none;
+  background: none;
+}
+.img {
+  height: 30px;
+  width: 30px;
+}
+.list-item-container {
+  list-style-type: none;
+}
+
+.flexing-container {
+  display: flex;
+  justify-content: space-between;
+}
+.question-heading {
+  color: #52606d;
+  font-size: 30px;
+  font-family: 'roboto';
+  font-weight: 700;
+}
+.line-header {
+  color: #e4e7eb;
+}
+.ans-description {
+  color: #9aa5b1;
+  font-size: 16px;
+  font-family: 'roboto';
+  font-weight: 400;
+}
